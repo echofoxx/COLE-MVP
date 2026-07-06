@@ -1,0 +1,3 @@
+COLE MVP v0.1.0
+Build: local-first static prototype
+Scope: synthetic modeling only; no live cyber operations

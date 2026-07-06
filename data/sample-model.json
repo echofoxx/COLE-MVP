@@ -1,0 +1,34 @@
+{
+  "name": "Full SCADA Network",
+  "classification": "CUI // DEMO",
+  "description": "Synthetic industrial operations model for COLE MVP demonstration.",
+  "entities": {
+    "nodes": [
+      "Operator Workstation",
+      "Jump Server",
+      "Enterprise Firewall",
+      "Process Historian",
+      "Primary HMI",
+      "Boiler PLC A",
+      "Pressure Sensor",
+      "Safety Controller"
+    ],
+    "links": [
+      "Admin Session",
+      "Zone Transit",
+      "Data Pull",
+      "Control Access",
+      "Control Commands",
+      "Telemetry",
+      "Safety Interlock"
+    ],
+    "functions": [
+      "Generate Electricity",
+      "Boiler Process",
+      "Security Monitoring",
+      "Engineering Control",
+      "Operations Reporting"
+    ]
+  },
+  "note": "This file summarizes the built-in demo data. The full editable state is embedded in src/app.js and can be exported from the running app."
+}

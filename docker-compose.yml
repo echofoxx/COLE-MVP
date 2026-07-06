@@ -1,0 +1,7 @@
+services:
+  cole-mvp:
+    build: .
+    container_name: cole-mvp-v010
+    ports:
+      - "8020:80"
+    restart: unless-stopped
